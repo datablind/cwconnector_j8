@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+	<modelVersion>4.0.0</modelVersion>
+	<!--   <groupId>ANYPOINT_ORG_ID</groupId> -->
+	<groupId>1faebe1d-807e-4843-a184-3abe39114eab</groupId>
+	<artifactId>cwconnector</artifactId>
+	<version>3.0.17</version>
+	<packaging>mule-extension</packaging>
+	<name>cwconnector</name>
+	<parent>
+		<groupId>org.mule.extensions</groupId>
+		<artifactId>mule-modules-parent</artifactId>
+		<version>1.1.3</version>
+	</parent>
+	
+
+	<dependencies>
+		<dependency>
+			<groupId>com.ztensor</groupId>
+			<artifactId>datacrypt</artifactId>
+			<version>3.0.4</version>
+			<scope>provided</scope>
+		</dependency>
+	
+<!--  		
+		<dependency>
+			<groupId>io.cipherworks</groupId>
+			<artifactId>cwdatacrypt</artifactId>
+			<version>2.0.5</version>
+			<scope>provided</scope>
+		</dependency>
+-->
+	</dependencies>
+	
+	
+	<repositories>
+		<repository>
+			<id>datablindrepo</id>
+			<name>GitHub OWNER Apache Maven Packages</name>
+<!--  			<url>https://maven.pkg.github.com/mjegann5/Securebort</url> -->
+			<url>https://maven.pkg.github.com/datablind/datacrypt</url>
+			
+		</repository>
+		<repository>
+			<id>anypoint-exchange-v3</id>
+			<name>Anypoint Exchange V3</name>
+			<url>https://maven.anypoint.mulesoft.com/api/v3/maven</url>
+			<layout>default</layout>
+		</repository>
+	</repositories>
+	<distributionManagement>
+		<snapshotRepository>
+			<id>exchange-server</id>
+			<name>Exchange Repository</name>
+			<url>https://maven.anypoint.mulesoft.com/api/v2/organizations/${project.groupId}/maven</url>
+			<layout>default</layout>
+		</snapshotRepository>
+
+		<repository>
+			<id>anypoint-exchange</id>
+			<name>Exchange Repository</name>
+			<url>https://maven.anypoint.mulesoft.com/api/v2/organizations/${project.groupId}/maven</url>
+			<layout>default</layout>
+		</repository>
+	</distributionManagement>
+</project>
